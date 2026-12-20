@@ -1,8 +1,9 @@
 # 💫 Hi, I'm Rajababu Shah
 <br/>
 3rd Year Computer Science student at MUIT, Lucknow. I build Websites, Softwares, and use neural networks to model fluid flow, and work on quantitative finance.
-
 ## 🌐 Socials
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://rajababushah.vercel.app)
+[![Resume](https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1vF3iyhHghnyZnHCALul3BmCwq2iJIXNe/view?usp=sharing)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Rajababu_Shah/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajababushah.in@gmail.com)
 
