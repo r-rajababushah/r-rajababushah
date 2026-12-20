@@ -1,17 +1,17 @@
 # Hi there, I'm Rajababu Shah 👋
 
-### Backend-Focused Software Developer | Full-Stack Developer | AI Application Developer
+### Backend Engineering | Full-Stack Development | AI Applications
 
 I'm a third-year B.Tech Computer Science and Engineering student at Maharishi University of Information Technology (MUIT), Lucknow, graduating in 2028.
 
-I'm passionate about building reliable, scalable backend systems, modern web applications, and AI-powered software. I enjoy taking projects from initial design and development to testing, deployment, and maintenance.
+I'm passionate about building reliable backend systems, scalable web applications, and AI-powered software. I enjoy taking projects from initial design and development to testing and deployment.
 
-- 🎓 Pursuing B.Tech in Computer Science and Engineering
-- 💻 Focused on Backend Engineering and Full-Stack Development
-- 🤖 Interested in AI-powered applications, LLM APIs, and RAG
+- 🎓 B.Tech Computer Science and Engineering — Class of 2028
+- 💻 Backend Engineering and Full-Stack Development
+- 🤖 Interested in LLMs, RAG, and AI-powered applications
 - 🌱 Continuously improving my software engineering and computer science fundamentals
 - 💼 Open to internships, freelance projects, and remote opportunities
-- 📍 Based in Lucknow, India
+- 📍 Lucknow, Uttar Pradesh, India
 
 ## 🌐 Connect with Me
 
@@ -29,7 +29,7 @@ A full-stack home-services booking platform designed and deployed for a repair a
 - Dynamic service catalogs powered by REST APIs.
 - Multi-step booking workflow with PostgreSQL persistence.
 - Responsive frontend with fallback caching.
-- Cloud image uploads and booking management.
+- Cloud image uploads and input validation.
 - Admin interface for tracking booking status.
 
 **Tech Stack:** React.js, TypeScript, Node.js, Express.js, PostgreSQL
@@ -44,12 +44,12 @@ A backend reservation system designed to handle concurrent booking requests reli
 - PostgreSQL transactions to prevent double-booking.
 - Redis caching and request rate limiting.
 - Automated integration testing with Jest.
-- Docker containerization and GitHub Actions CI/CD.
-- Deployment on AWS.
+- Docker containerization.
+- GitHub Actions CI/CD and AWS deployment.
 
-**Tech Stack:** Node.js, TypeScript, Express.js, PostgreSQL, Redis, Docker, AWS
+**Tech Stack:** Node.js, TypeScript, Express.js, PostgreSQL, Redis, Docker, AWS, Jest
 
-### 🤖 Document Q&A API — Retrieval-Augmented Generation
+### 🤖 Document Q&A API — RAG
 
 An AI-powered API that enables users to ask questions about PDF documents and receive context-aware answers.
 
@@ -57,7 +57,8 @@ An AI-powered API that enables users to ask questions about PDF documents and re
 - Embedding storage and vector similarity search.
 - Retrieval-Augmented Generation (RAG).
 - LLM integration with source references.
-- API validation, error handling, and automated testing.
+- Input validation and error handling.
+- Automated testing with Pytest.
 
 **Tech Stack:** Python, FastAPI, PostgreSQL, pgvector, Docker, LLM APIs, Pytest
 
@@ -82,7 +83,7 @@ A full-stack application for organizing and managing job applications throughout
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### Backend Development
 
@@ -111,7 +112,7 @@ A full-stack application for organizing and managing job applications throughout
 
 ![LLM APIs](https://img.shields.io/badge/LLM_APIs-412991?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/Retrieval_Augmented_Generation-6C47FF?style=for-the-badge)
-![Vector Search](https://img.shields.io/badge/Vector_Search-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Vector Search](https://img.shields.io/badge/Vector_Search-005571?style=for-the-badge)
 
 ### Cloud & DevOps
 
@@ -138,7 +139,7 @@ A full-stack application for organizing and managing job applications throughout
 
 **Bachelor of Technology — Computer Science and Engineering**
 
-Maharishi University of Information Technology, Lucknow, India
+Maharishi University of Information Technology (MUIT), Lucknow, India
 
 Expected Graduation: 2028
 
@@ -151,53 +152,60 @@ Expected Graduation: 2028
 - JavaScript Algorithms and Data Structures — freeCodeCamp
 - Front End Development Libraries — freeCodeCamp
 
-## 💼 Open to Work
+## 💼 Available for Work
 
-I'm currently open to:
+I'm currently open to internships, freelance projects, and remote contract opportunities in:
 
-- Software Engineering Internships
-- Backend Development Internships
-- Full-Stack Development Internships
-- AI Application Development Opportunities
-- Freelance and Remote Contract Projects
+- Software Engineering
+- Backend Development
+- Full-Stack Development
+- AI Application Development
 
-I can help build:
+### What I Can Build
 
 - Full-stack websites and web applications
-- Backend systems and REST APIs
+- REST APIs and backend systems
 - Business dashboards and management systems
 - Booking and reservation platforms
 - Database-driven applications
 - AI-powered applications and document Q&A systems
 
-Have a project or an opportunity in mind?
+Have a project or an opportunity in mind? Feel free to reach out with your requirements and timeline.
 
-**Email:** [rajababushah.in@gmail.com](mailto:rajababushah.in@gmail.com)
+[![Hire Me](https://img.shields.io/badge/Hire_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajababushah.in@gmail.com)
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=r-rajababushah&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub Statistics" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=r-rajababushah&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=r-rajababushah&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=r-rajababushah&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
 </p>
 
+## 🔥 GitHub Streak
+
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=r-rajababushah&theme=tokyonight&hide_border=true&layout=compact" alt="Most Used Languages" />
+  <img width="70%" src="https://streak-stats.demolab.com/?user=r-rajababushah&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ## 📈 Contribution Activity
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=r-rajababushah&theme=tokyo-night&hide_border=true)](https://github.com/r-rajababushah)
+<p align="center">
+  <a href="https://github.com/r-rajababushah">
+    <img width="100%" src="https://ghchart.rshah.org/7aa2f7/r-rajababushah" alt="GitHub Contribution Graph" />
+  </a>
+</p>
 
 ## 🏆 GitHub Achievements
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=r-rajababushah&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8)
+<p align="center">
+  <img width="100%" src="https://github-trophies.vercel.app/?username=r-rajababushah&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub Trophies" />
+</p>
 
 ## 📚 Beyond the Code
 
 Outside of technology, I enjoy reading literature and philosophy, watching films, exploring new places, and learning about human psychology.
 
-I believe in continuous learning, intellectual curiosity, meaningful relationships, and building technology that solves real-world problems.
+I value intellectual curiosity, continuous learning, creativity, and building technology that solves meaningful real-world problems.
 
 ---
 
@@ -206,5 +214,5 @@ I believe in continuous learning, intellectual curiosity, meaningful relationshi
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=r-rajababushah&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=r-rajababushah&label=Profile%20Views&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
 </p>
