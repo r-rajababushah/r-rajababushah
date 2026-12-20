@@ -187,14 +187,6 @@ Have a project or an opportunity in mind? Feel free to reach out with your requi
   <img width="70%" src="https://streak-stats.demolab.com/?user=r-rajababushah&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <a href="https://github.com/r-rajababushah">
-    <img width="100%" src="https://ghchart.rshah.org/7aa2f7/r-rajababushah" alt="GitHub Contribution Graph" />
-  </a>
-</p>
-
 ## 🏆 GitHub Achievements
 
 <p align="center">
