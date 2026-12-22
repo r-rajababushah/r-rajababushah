@@ -7,11 +7,11 @@ interface FeaturedProjectsProps {
 }
 
 export const FeaturedProjects: React.FC<FeaturedProjectsProps> = ({ onSelectProject }) => {
-  const [activeFilter, setActiveFilter] = useState<'all' | 'compose' | 'fullstack'>('all');
+  const [activeFilter, setActiveFilter] = useState<'all' | 'native' | 'fullstack'>('all');
 
   const filteredProjects = PROJECTS.filter((p) => {
     if (activeFilter === 'all') return true;
-    if (activeFilter === 'compose') return p.category === 'compose';
+    if (activeFilter === 'native') return p.category === 'native';
     if (activeFilter === 'fullstack') return p.category === 'fullstack';
     return true;
   });
@@ -26,7 +26,7 @@ export const FeaturedProjects: React.FC<FeaturedProjectsProps> = ({ onSelectProj
               Engineered Applications
             </div>
             <h2 className="font-['Plus_Jakarta_Sans',sans-serif] text-[28px] sm:text-[36px] font-bold text-[#dfe2ee] tracking-tight">
-              Featured Works &amp; Mobile Applications
+              Featured Software Projects
             </h2>
           </div>
 
@@ -40,17 +40,17 @@ export const FeaturedProjects: React.FC<FeaturedProjectsProps> = ({ onSelectProj
                   : 'text-[#bcc9cd] hover:text-[#dfe2ee]'
               }`}
             >
-              All Native
+              All Projects
             </button>
             <button
-              onClick={() => setActiveFilter('compose')}
+              onClick={() => setActiveFilter('native')}
               className={`px-3 py-1 rounded text-xs font-semibold font-['Inter',sans-serif] transition-all cursor-pointer ${
-                activeFilter === 'compose'
+                activeFilter === 'native'
                   ? 'bg-[#06b6d4] text-[#00424f] shadow-sm'
                   : 'text-[#bcc9cd] hover:text-[#dfe2ee]'
               }`}
             >
-              Jetpack Compose
+              Desktop / Mobile
             </button>
             <button
               onClick={() => setActiveFilter('fullstack')}
@@ -75,13 +75,7 @@ export const FeaturedProjects: React.FC<FeaturedProjectsProps> = ({ onSelectProj
               >
                 {/* Media Header */}
                 <div className="relative h-64 w-full bg-[#0a0e16] overflow-hidden">
-                  <img
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    alt={project.altText}
-                    src={project.image}
-                    referrerPolicy="no-referrer"
-                    loading="lazy"
-                  />
+                  <div className="w-full h-full flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-[#181c24] to-[#0a0e16] text-[#4cd7f6]"><span className="material-symbols-outlined text-6xl">{project.category === 'fullstack' ? 'web' : 'devices'}</span><span className="font-['JetBrains_Mono',monospace] text-xs text-[#bcc9cd]">{project.categoryLabel}</span></div>
                   {/* Subtle vignette gradient */}
                   <div className="absolute inset-0 bg-gradient-to-t from-[#1c2028] via-transparent to-transparent opacity-80 pointer-events-none"></div>
 
@@ -142,19 +136,13 @@ export const FeaturedProjects: React.FC<FeaturedProjectsProps> = ({ onSelectProj
 
                   {/* Action Buttons Footer */}
                   <div className="mt-8 pt-4 border-t border-[#3d494c]/30 flex flex-wrap items-center justify-between gap-3">
-                    <button
-                      onClick={() => onSelectProject(project)}
-                      className="inline-flex items-center gap-1.5 font-['Inter',sans-serif] text-sm font-semibold text-[#4cd7f6] hover:underline cursor-pointer"
-                    >
-                      <span className="material-symbols-outlined text-[18px]">code</span>
-                      <span>Code Repository</span>
-                    </button>
+                    <a href={project.repoUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#4cd7f6] hover:underline"><span className="material-symbols-outlined text-[18px]">code</span><span>Code Repository</span></a>
 
                     <button
                       onClick={() => onSelectProject(project)}
                       className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#262a33] text-[#dfe2ee] font-['Inter',sans-serif] text-sm font-medium hover:bg-[#353942] hover:text-[#4cd7f6] border border-[#3d494c]/40 transition-all cursor-pointer active:scale-95 shadow-sm"
                     >
-                      <span>{project.liveDemoTitle}</span>
+                      <span>Project details</span>
                       <span className="material-symbols-outlined text-[18px]">open_in_new</span>
                     </button>
                   </div>

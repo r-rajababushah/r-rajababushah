@@ -16,8 +16,8 @@ export const TechnicalArsenal: React.FC = () => {
             </h2>
           </div>
           <div className="font-['JetBrains_Mono',monospace] text-[12px] sm:text-[13px] text-[#bcc9cd] flex items-center gap-2 bg-[#1c2028] px-3.5 py-1.5 rounded-lg border border-[#3d494c]/30">
-            <span className="material-symbols-outlined text-[#4cd7f6] text-[18px]">verified</span>
-            <span>Computer Science Undergraduate • 8.8+ CGPA</span>
+            <span className="material-symbols-outlined text-[#4cd7f6] text-[18px]">school</span>
+            <span>Computer Science Undergraduate • 2028</span>
           </div>
         </div>
 
@@ -30,13 +30,13 @@ export const TechnicalArsenal: React.FC = () => {
                 <span className="material-symbols-outlined text-[28px]">developer_mode_tv</span>
               </div>
               <h3 className="font-['Plus_Jakarta_Sans',sans-serif] text-[22px] sm:text-[24px] font-semibold text-[#dfe2ee]">
-                Modern Native Specialization
+                Learning & Building
               </h3>
               <p className="font-['Inter',sans-serif] text-[15px] leading-[1.65] text-[#bcc9cd]">
-                Passionate about the internal mechanics of mobile runtimes, lifecycle state preservation, and low-latency reactive systems. My daily stack centers around declarative UI pipelines in Jetpack Compose, asynchronous stream dispatching via Coroutines and Flow, and modular MVVM/MVI architectures.
+                I am interested in backend engineering, full-stack web development and AI applications. I build practical software projects while strengthening my technical fundamentals.
               </p>
               <p className="font-['Inter',sans-serif] text-[15px] leading-[1.65] text-[#bcc9cd]">
-                Combining practical Android engineering with theoretical rigor in Operating Systems, Thread Safety, and Algorithm Optimization to architect resilient software.
+                My current focus is computer science fundamentals, Python, APIs and database-driven applications.
               </p>
             </div>
 
@@ -49,7 +49,7 @@ export const TechnicalArsenal: React.FC = () => {
                     B.Tech in Computer Science
                   </span>
                   <span className="font-['JetBrains_Mono',monospace] text-xs text-[#bcc9cd]">
-                    Class of 2026 • Lead DSC
+                    Class of 2028
                   </span>
                 </div>
               </div>

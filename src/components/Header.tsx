@@ -63,7 +63,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenResume, activeSection }) =
               Rajababu Shah
             </span>
             <span className="font-['JetBrains_Mono',monospace] text-[11px] text-[#4cd7f6] tracking-wider uppercase font-semibold">
-              Android • B.Tech CSE
+              Software • B.Tech CSE
             </span>
           </div>
         </a>
@@ -75,7 +75,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenResume, activeSection }) =
             <span className="relative inline-flex rounded-full h-2 w-2 bg-[#4fdbc8]"></span>
           </span>
           <span className="font-['JetBrains_Mono',monospace] text-[11px] text-[#4fdbc8] font-medium px-1">
-            Available for Summer 2025 Internships
+            Open to internships
           </span>
         </div>
 
@@ -145,7 +145,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenResume, activeSection }) =
         <div className="lg:hidden bg-[#181c24] border-b border-[#3d494c]/40 px-6 py-4 flex flex-col gap-2">
           <div className="flex items-center gap-2 py-1 mb-2 text-xs text-[#4fdbc8] font-['JetBrains_Mono',monospace]">
             <span className="w-2 h-2 rounded-full bg-[#4fdbc8] animate-pulse"></span>
-            Available for Summer 2025 Internships
+            Open to internships
           </div>
           {navItems.map((item) => (
             <a

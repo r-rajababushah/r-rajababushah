@@ -4,21 +4,17 @@ export const ContactSection: React.FC = () => {
   const [formData, setFormData] = useState({
     name: '',
     email: '',
-    subject: 'Summer 2025 Android Internship Inquiry',
+    subject: 'Internship Inquiry',
     message: ''
   });
-  const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [copyEmailSuccess, setCopyEmailSuccess] = useState(false);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    setIsSubmitting(true);
-    // Simulate real network submission
-    setTimeout(() => {
-      setIsSubmitting(false);
-      setIsSubmitted(true);
-    }, 600);
+    const body = `Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`;
+    window.location.href = `mailto:rajababushah.in@gmail.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(body)}`;
+    setIsSubmitted(true);
   };
 
   const handleCopyEmail = () => {
@@ -42,7 +38,7 @@ export const ContactSection: React.FC = () => {
             Let's Build Something Exceptional
           </h2>
           <p className="font-['Inter',sans-serif] text-[15px] leading-[1.65] text-[#bcc9cd] mt-2">
-            Seeking impactful Summer 2025 engineering internships, Android contracting roles, or innovative open-source partnerships.
+            Open to software engineering internships, freelance web projects and technical collaborations.
           </p>
         </div>
 
@@ -61,10 +57,10 @@ export const ContactSection: React.FC = () => {
                 </span>
               </div>
               <h3 className="font-['Plus_Jakarta_Sans',sans-serif] text-[18px] font-semibold text-[#dfe2ee] mb-2">
-                Available for Summer 2025 Internships
+                Open to internships
               </h3>
               <p className="font-['Inter',sans-serif] text-[13px] leading-[1.6] text-[#bcc9cd]">
-                Prepared to relocate or operate globally remote. Ready to contribute production Kotlin code from Day 1.
+                Interested in backend, full-stack and software engineering opportunities.
               </p>
             </div>
 
@@ -160,7 +156,7 @@ export const ContactSection: React.FC = () => {
                   Send a Message
                 </h3>
                 <p className="font-['Inter',sans-serif] text-[13px] text-[#bcc9cd] mb-6">
-                  Responses typically within 24 hours.
+                  This opens your email app with your message filled in. You must send it from there.
                 </p>
 
                 <div className="space-y-4">
@@ -215,11 +211,11 @@ export const ContactSection: React.FC = () => {
                       value={formData.subject}
                       onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                     >
-                      <option className="bg-[#0a0e16]" value="Summer 2025 Android Internship Inquiry">
-                        Summer 2025 Android Internship Inquiry
+                      <option className="bg-[#0a0e16]" value="Internship Inquiry">
+                        Internship Inquiry
                       </option>
-                      <option className="bg-[#0a0e16]" value="Freelance / Mobile Project Contracting">
-                        Freelance / Mobile Project Contracting
+                      <option className="bg-[#0a0e16]" value="Freelance / Software Project Inquiry">
+                        Freelance / Software Project Inquiry
                       </option>
                       <option className="bg-[#0a0e16]" value="Open Source / Technical Collaboration">
                         Open Source / Technical Collaboration
@@ -240,7 +236,7 @@ export const ContactSection: React.FC = () => {
                     <textarea
                       className="w-full px-4 py-2.5 rounded-lg bg-[#0a0e16] text-[#dfe2ee] placeholder:text-[#869397] text-sm border border-[#3d494c]/30 focus:outline-none focus:border-[#4cd7f6] focus:bg-[#181c24] transition-all resize-none"
                       id="message"
-                      placeholder="Hi Rajababu, we loved your HomeCare Solutions app and would like to discuss our upcoming Android engineering internship..."
+                      placeholder="Hi Rajababu, I'd like to discuss a software engineering opportunity..."
                       required
                       rows={4}
                       value={formData.message}
@@ -255,9 +251,9 @@ export const ContactSection: React.FC = () => {
                 <button
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-[#4cd7f6] text-[#003640] font-semibold text-sm transition-all hover:bg-[#acedff] shadow-lg hover:shadow-cyan-500/30 cursor-pointer disabled:opacity-50 active:scale-95"
                   type="submit"
-                  disabled={isSubmitting}
+
                 >
-                  <span>{isSubmitting ? 'Transmitting...' : 'Transmit Message'}</span>
+                  <span>Open email draft</span>
                   <span className="material-symbols-outlined text-[18px]">send</span>
                 </button>
 
@@ -267,7 +263,7 @@ export const ContactSection: React.FC = () => {
                     id="form-feedback"
                   >
                     <span className="material-symbols-outlined text-[16px]">check_circle</span>
-                    <span>Payload dispatched! Acknowledged.</span>
+                    <span>Your email app should open. If it does not, copy the address and send your message manually.</span>
                   </div>
                 )}
               </div>

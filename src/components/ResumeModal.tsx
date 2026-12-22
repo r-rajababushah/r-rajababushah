@@ -25,10 +25,10 @@ ${RESUME_DATA.summary}
 - Database: ${RESUME_DATA.skills.database.join(', ')}
 - Tools: ${RESUME_DATA.skills.tools.join(', ')}
 
-## EXPERIENCE
+## PROJECTS & EXPERIENCE
 ${RESUME_DATA.experience
   .map(
-    (exp) => `### ${exp.role} — ${exp.company} (${exp.period})
+    (exp) => `### ${exp.role} — ${exp.company}${exp.period ? ` (${exp.period})` : ''}
 ${exp.type}
 ${exp.points.map((p) => `- ${p}`).join('\n')}`
   )
@@ -38,7 +38,7 @@ ${exp.points.map((p) => `- ${p}`).join('\n')}`
 ${RESUME_DATA.education
   .map(
     (edu) => `### ${edu.degree}
-${edu.institution} (${edu.period}) — ${edu.score}`
+${edu.institution} (${edu.period})${edu.score ? ` — ${edu.score}` : ''}`
   )
   .join('\n\n')}
 
@@ -75,7 +75,7 @@ ${RESUME_DATA.certifications.map((c) => `- ${c}`).join('\n')}
                 Inspect Resume
               </h3>
               <p className="font-['JetBrains_Mono',monospace] text-xs text-[#bcc9cd]">
-                Verified Credentials • Rajababu Shah
+                Résumé • Rajababu Shah
               </p>
             </div>
           </div>
@@ -223,7 +223,7 @@ ${RESUME_DATA.certifications.map((c) => `- ${c}`).join('\n')}
               {/* Experience */}
               <div>
                 <h2 className="font-['JetBrains_Mono',monospace] text-xs uppercase tracking-wider text-[#4cd7f6] font-bold mb-3 pb-1 border-b border-[#3d494c]/30">
-                  Work Experience
+                  Projects &amp; Experience
                 </h2>
                 <div className="space-y-4">
                   {RESUME_DATA.experience.map((exp, idx) => (
@@ -299,7 +299,7 @@ ${RESUME_DATA.certifications.map((c) => `- ${c}`).join('\n')}
         {/* Modal Footer */}
         <div className="p-4 border-t border-[#3d494c]/40 bg-[#181c24] flex items-center justify-between">
           <span className="font-['JetBrains_Mono',monospace] text-xs text-[#869397]">
-            Status: Summer 2025 Internship Ready
+            Open to internships and freelance opportunities
           </span>
           <button
             onClick={onClose}

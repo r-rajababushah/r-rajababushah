@@ -21,7 +21,7 @@ export const Footer: React.FC = () => {
               </span>
             </div>
             <p className="font-['Inter',sans-serif] text-sm text-[#bcc9cd] max-w-md mt-1 leading-relaxed">
-              Android Developer and Computer Science undergraduate building resilient, native mobile experiences, scalable architectural foundations, and modern high-performance tools.
+              Computer Science undergraduate interested in backend engineering, full-stack development and practical software.
             </p>
           </div>
 
@@ -51,7 +51,7 @@ export const Footer: React.FC = () => {
                   onClick={() => scrollTo('#featured-projects')}
                   className="text-sm text-[#bcc9cd] hover:text-[#4cd7f6] transition-colors cursor-pointer text-left"
                 >
-                  Native Work
+                  Projects
                 </button>
               </li>
               <li>
@@ -92,23 +92,13 @@ export const Footer: React.FC = () => {
                   <span>LinkedIn</span>
                 </a>
               </li>
-              <li>
-                <a
-                  className="text-sm text-[#bcc9cd] hover:text-[#4fdbc8] flex items-center gap-1.5 transition-colors"
-                  href="https://x.com"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  <span className="font-['JetBrains_Mono',monospace] text-xs text-[#4fdbc8]">x/</span>
-                  <span>X (Twitter)</span>
-                </a>
-              </li>
+
               <li>
                 <a
                   className="text-sm text-[#bcc9cd] hover:text-[#4cd7f6] transition-colors"
                   href="mailto:rajababushah.in@gmail.com"
                 >
-                  Encrypted Mail
+                  Email
                 </a>
               </li>
             </ul>
@@ -117,11 +107,11 @@ export const Footer: React.FC = () => {
 
         <div className="pt-6 border-t border-[#3d494c]/20 flex flex-col sm:flex-row items-center justify-between gap-3">
           <span className="font-['JetBrains_Mono',monospace] text-xs text-[#bcc9cd]">
-            © 2025 Rajababu Shah. Engineered with Kotlin &amp; Compose mindset.
+            © {new Date().getFullYear()} Rajababu Shah.
           </span>
           <div className="flex items-center gap-4">
             <span className="font-['JetBrains_Mono',monospace] text-xs text-[#869397]">
-              B.Tech CSE • Class of 2026
+              B.Tech CSE • Class of 2028
             </span>
           </div>
         </div>

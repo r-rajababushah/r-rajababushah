@@ -13,7 +13,8 @@ export interface Project {
   techStack: string[];
   repoUrl: string;
   liveDemoTitle: string;
-  liveDemoType: 'playstore' | 'apk' | 'sandbox' | 'architecture';
+  liveDemoType: 'playstore' | 'apk' | 'sandbox' | 'architecture' | 'website';
+  liveUrl?: string;
 }
 
 export interface SkillCategory {
